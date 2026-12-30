@@ -96,6 +96,11 @@ function applySelectedChain(index: number) {
 async function onCsvFile(event: Event) {
   const file = (event.target as HTMLInputElement).files?.[0]
   if (!file) return
+  if (file.size > 200_000) {
+    csvErrors.value = ['CSV is too large. Use a file under 200 KB.']
+    csvText.value = ''
+    return
+  }
   csvText.value = await file.text()
 }
 

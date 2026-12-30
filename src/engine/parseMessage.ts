@@ -1,4 +1,5 @@
 import { addDays, formatDayName, parseTimeToMinutes, weekdayOf } from './time'
+import { MAX_MESSAGE_CHARS } from './limits'
 import type { ParsedCallOut, Shift, StaffMember } from './types'
 
 const WEEKDAYS: Record<string, number> = {
@@ -91,6 +92,20 @@ export function parseCallOutMessage(
   weekStart: string,
 ): ParsedCallOut {
   const errors: string[] = []
+  if (message.length > MAX_MESSAGE_CHARS) {
+    return {
+      ok: false,
+      staffId: null,
+      staffName: null,
+      date: null,
+      start: null,
+      end: null,
+      shiftId: null,
+      message,
+      errors: [`Call-out message is too long. Keep it under ${MAX_MESSAGE_CHARS} characters.`],
+    }
+  }
+
   const text = normalize(message)
   if (!text) {
     return {
