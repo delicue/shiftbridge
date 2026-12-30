@@ -1,6 +1,7 @@
 <script setup lang="ts">
 import { computed, ref } from 'vue'
 import { formatDayName, weekDates } from './engine'
+import { formatLocalDateTime } from './format'
 import { useShiftBridge } from './composables/useShiftBridge'
 
 type ViewId = 'schedule' | 'callout' | 'swaps' | 'fairness' | 'data'
@@ -371,7 +372,7 @@ function decideSwapOffer(swapId: string, decision: 'approved' | 'declined') {
           <h2>Audit log</h2>
           <article v-for="entry in teamAudit" :key="entry.id" class="audit-item">
             <strong>{{ entry.action }}</strong>
-            <p class="muted">{{ entry.timestamp }} · {{ entry.actor }}</p>
+            <p class="muted">{{ formatLocalDateTime(entry.timestamp) }} · {{ entry.actor }}</p>
             <p>{{ entry.details }}</p>
           </article>
         </div>

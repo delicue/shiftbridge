@@ -4,6 +4,16 @@ Fair, explainable shift coverage and swap-chain planning for small clinics, rest
 
 **Live demo:** https://shiftbridge.apps.grok.bot
 
+## Demo video
+
+Captioned walkthrough: [docs/demo/shiftbridge-demo.mp4](docs/demo/shiftbridge-demo.mp4)
+
+https://github.com/delicue/shiftbridge/blob/main/docs/demo/shiftbridge-demo.mp4
+
+## Pitch deck
+
+[ShiftBridge pitch deck (PDF)](docs/pitch/ShiftBridge-pitch.pdf)
+
 ## Problem
 
 Small teams still coordinate the week in a group chat. When someone calls out, the manager texts whoever answers first. The same reliable people pick up extra shifts, overtime piles up, and rest rules get ignored because the shift starts in an hour.

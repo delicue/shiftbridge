@@ -1,4 +1,5 @@
 import { durationHours, formatDayName, parseTimeToMinutes, rangesOverlap, restHoursBetween, weekdayOf } from './time'
+import { withRoleArticle } from './grammar'
 import type { ConstraintFailure, Shift, StaffMember, TimeRange } from './types'
 
 export function staffShifts(shifts: Shift[], staffId: string, ignoreShiftIds: string[] = []): Shift[] {
@@ -51,7 +52,7 @@ export function evaluateAssignment(
   if (staff.role !== target.role) {
     failures.push({
       code: 'role',
-      reason: `${staff.name} is a ${staff.role}, but this shift needs a ${target.role}.`,
+      reason: `${staff.name} is ${withRoleArticle(staff.role)}, but this shift needs ${withRoleArticle(target.role)}.`,
     })
   }
 

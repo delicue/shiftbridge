@@ -1,4 +1,5 @@
 import { evaluateAssignment, restBufferHours, weeklyHours } from './constraints'
+import { withRoleArticle } from './grammar'
 import { durationHours } from './time'
 import { OVERTIME_HOURS, type RankedCandidate, type RankingResult, type Shift, type StaffMember } from './types'
 
@@ -44,7 +45,7 @@ export function explainEligible(staff: StaffMember, shift: Shift, shifts: Shift[
   const projected = currentHours + durationHours(shift)
   const restBuffer = restBufferHours(staff, shift, shifts)
   const reasons = [
-    `Role match: ${staff.name} is a ${staff.role}.`,
+    `Role match: ${staff.name} is ${withRoleArticle(staff.role)}.`,
     `Available for ${shift.date} ${shift.start}–${shift.end}.`,
     `Rest buffer is ${restBuffer.toFixed(1)}h (minimum ${staff.minRestHours}h).`,
     `Hours would go from ${currentHours.toFixed(1)}h to ${projected.toFixed(1)}h (cap ${staff.maxHours}h).`,
