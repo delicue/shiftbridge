@@ -1,0 +1,1788 @@
+{
+  "clinicStaff": [
+    {
+      "id": "c-maria",
+      "name": "Maria Santos",
+      "role": "RN",
+      "teamId": "clinic",
+      "maxHours": 40,
+      "minRestHours": 10,
+      "recentExtraShifts": 1,
+      "availability": [
+        {
+          "day": 0,
+          "start": "07:00",
+          "end": "23:00"
+        },
+        {
+          "day": 1,
+          "start": "07:00",
+          "end": "23:00"
+        },
+        {
+          "day": 2,
+          "start": "07:00",
+          "end": "23:00"
+        },
+        {
+          "day": 3,
+          "start": "07:00",
+          "end": "23:00"
+        },
+        {
+          "day": 4,
+          "start": "07:00",
+          "end": "23:00"
+        }
+      ]
+    },
+    {
+      "id": "c-james",
+      "name": "James Okonkwo",
+      "role": "RN",
+      "teamId": "clinic",
+      "maxHours": 40,
+      "minRestHours": 10,
+      "recentExtraShifts": 3,
+      "availability": [
+        {
+          "day": 0,
+          "start": "07:00",
+          "end": "23:00"
+        },
+        {
+          "day": 1,
+          "start": "07:00",
+          "end": "23:00"
+        },
+        {
+          "day": 2,
+          "start": "07:00",
+          "end": "23:00"
+        },
+        {
+          "day": 3,
+          "start": "07:00",
+          "end": "23:00"
+        },
+        {
+          "day": 4,
+          "start": "07:00",
+          "end": "23:00"
+        },
+        {
+          "day": 5,
+          "start": "07:00",
+          "end": "23:00"
+        },
+        {
+          "day": 6,
+          "start": "07:00",
+          "end": "23:00"
+        }
+      ]
+    },
+    {
+      "id": "c-priya",
+      "name": "Priya Shah",
+      "role": "RN",
+      "teamId": "clinic",
+      "maxHours": 40,
+      "minRestHours": 10,
+      "recentExtraShifts": 0,
+      "availability": [
+        {
+          "day": 0,
+          "start": "11:00",
+          "end": "23:00"
+        },
+        {
+          "day": 1,
+          "start": "11:00",
+          "end": "23:00"
+        },
+        {
+          "day": 2,
+          "start": "11:00",
+          "end": "23:00"
+        },
+        {
+          "day": 3,
+          "start": "11:00",
+          "end": "23:00"
+        },
+        {
+          "day": 4,
+          "start": "11:00",
+          "end": "23:00"
+        },
+        {
+          "day": 5,
+          "start": "07:00",
+          "end": "23:00"
+        },
+        {
+          "day": 6,
+          "start": "07:00",
+          "end": "23:00"
+        }
+      ]
+    },
+    {
+      "id": "c-elena",
+      "name": "Elena Vasquez",
+      "role": "RN",
+      "teamId": "clinic",
+      "maxHours": 36,
+      "minRestHours": 12,
+      "recentExtraShifts": 2,
+      "availability": [
+        {
+          "day": 0,
+          "start": "07:00",
+          "end": "23:00"
+        },
+        {
+          "day": 2,
+          "start": "07:00",
+          "end": "23:00"
+        },
+        {
+          "day": 3,
+          "start": "07:00",
+          "end": "23:00"
+        },
+        {
+          "day": 4,
+          "start": "07:00",
+          "end": "23:00"
+        },
+        {
+          "day": 5,
+          "start": "07:00",
+          "end": "23:00"
+        }
+      ]
+    },
+    {
+      "id": "c-luis",
+      "name": "Luis Ortega",
+      "role": "RN",
+      "teamId": "clinic",
+      "maxHours": 40,
+      "minRestHours": 10,
+      "recentExtraShifts": 0,
+      "availability": [
+        {
+          "day": 0,
+          "start": "07:00",
+          "end": "23:00"
+        },
+        {
+          "day": 1,
+          "start": "07:00",
+          "end": "23:00"
+        },
+        {
+          "day": 2,
+          "start": "07:00",
+          "end": "23:00"
+        },
+        {
+          "day": 4,
+          "start": "07:00",
+          "end": "23:00"
+        },
+        {
+          "day": 5,
+          "start": "07:00",
+          "end": "23:00"
+        },
+        {
+          "day": 6,
+          "start": "07:00",
+          "end": "23:00"
+        },
+        {
+          "day": 3,
+          "start": "09:00",
+          "end": "19:00"
+        }
+      ]
+    },
+    {
+      "id": "c-chris",
+      "name": "Chris Nguyen",
+      "role": "MA",
+      "teamId": "clinic",
+      "maxHours": 40,
+      "minRestHours": 8,
+      "recentExtraShifts": 1,
+      "availability": [
+        {
+          "day": 0,
+          "start": "07:00",
+          "end": "20:00"
+        },
+        {
+          "day": 1,
+          "start": "07:00",
+          "end": "20:00"
+        },
+        {
+          "day": 2,
+          "start": "07:00",
+          "end": "20:00"
+        },
+        {
+          "day": 3,
+          "start": "07:00",
+          "end": "20:00"
+        },
+        {
+          "day": 4,
+          "start": "07:00",
+          "end": "20:00"
+        }
+      ]
+    },
+    {
+      "id": "c-aisha",
+      "name": "Aisha Rahman",
+      "role": "MA",
+      "teamId": "clinic",
+      "maxHours": 36,
+      "minRestHours": 8,
+      "recentExtraShifts": 0,
+      "availability": [
+        {
+          "day": 0,
+          "start": "07:00",
+          "end": "20:00"
+        },
+        {
+          "day": 1,
+          "start": "07:00",
+          "end": "20:00"
+        },
+        {
+          "day": 2,
+          "start": "07:00",
+          "end": "20:00"
+        },
+        {
+          "day": 3,
+          "start": "07:00",
+          "end": "20:00"
+        },
+        {
+          "day": 4,
+          "start": "07:00",
+          "end": "20:00"
+        },
+        {
+          "day": 5,
+          "start": "07:00",
+          "end": "20:00"
+        }
+      ]
+    },
+    {
+      "id": "c-diego",
+      "name": "Diego Morales",
+      "role": "MA",
+      "teamId": "clinic",
+      "maxHours": 40,
+      "minRestHours": 8,
+      "recentExtraShifts": 2,
+      "availability": [
+        {
+          "day": 0,
+          "start": "07:00",
+          "end": "20:00"
+        },
+        {
+          "day": 1,
+          "start": "07:00",
+          "end": "20:00"
+        },
+        {
+          "day": 2,
+          "start": "07:00",
+          "end": "20:00"
+        },
+        {
+          "day": 3,
+          "start": "07:00",
+          "end": "20:00"
+        },
+        {
+          "day": 4,
+          "start": "07:00",
+          "end": "20:00"
+        },
+        {
+          "day": 5,
+          "start": "07:00",
+          "end": "20:00"
+        },
+        {
+          "day": 6,
+          "start": "07:00",
+          "end": "20:00"
+        }
+      ]
+    },
+    {
+      "id": "c-hannah",
+      "name": "Hannah Brooks",
+      "role": "MA",
+      "teamId": "clinic",
+      "maxHours": 32,
+      "minRestHours": 8,
+      "recentExtraShifts": 0,
+      "availability": [
+        {
+          "day": 1,
+          "start": "07:00",
+          "end": "20:00"
+        },
+        {
+          "day": 2,
+          "start": "07:00",
+          "end": "20:00"
+        },
+        {
+          "day": 3,
+          "start": "07:00",
+          "end": "20:00"
+        },
+        {
+          "day": 4,
+          "start": "07:00",
+          "end": "20:00"
+        },
+        {
+          "day": 5,
+          "start": "07:00",
+          "end": "20:00"
+        },
+        {
+          "day": 6,
+          "start": "07:00",
+          "end": "20:00"
+        }
+      ]
+    },
+    {
+      "id": "c-omar",
+      "name": "Omar Haddad",
+      "role": "Front Desk",
+      "teamId": "clinic",
+      "maxHours": 40,
+      "minRestHours": 8,
+      "recentExtraShifts": 1,
+      "availability": [
+        {
+          "day": 0,
+          "start": "07:00",
+          "end": "19:00"
+        },
+        {
+          "day": 1,
+          "start": "07:00",
+          "end": "19:00"
+        },
+        {
+          "day": 2,
+          "start": "07:00",
+          "end": "19:00"
+        },
+        {
+          "day": 3,
+          "start": "07:00",
+          "end": "19:00"
+        },
+        {
+          "day": 4,
+          "start": "07:00",
+          "end": "19:00"
+        }
+      ]
+    },
+    {
+      "id": "c-lily",
+      "name": "Lily Chen",
+      "role": "Front Desk",
+      "teamId": "clinic",
+      "maxHours": 32,
+      "minRestHours": 8,
+      "recentExtraShifts": 0,
+      "availability": [
+        {
+          "day": 0,
+          "start": "07:00",
+          "end": "19:00"
+        },
+        {
+          "day": 1,
+          "start": "07:00",
+          "end": "19:00"
+        },
+        {
+          "day": 2,
+          "start": "07:00",
+          "end": "19:00"
+        },
+        {
+          "day": 3,
+          "start": "07:00",
+          "end": "19:00"
+        },
+        {
+          "day": 4,
+          "start": "07:00",
+          "end": "19:00"
+        },
+        {
+          "day": 5,
+          "start": "07:00",
+          "end": "19:00"
+        }
+      ]
+    },
+    {
+      "id": "c-noah",
+      "name": "Noah Williams",
+      "role": "Front Desk",
+      "teamId": "clinic",
+      "maxHours": 40,
+      "minRestHours": 8,
+      "recentExtraShifts": 2,
+      "availability": [
+        {
+          "day": 0,
+          "start": "07:00",
+          "end": "19:00"
+        },
+        {
+          "day": 1,
+          "start": "07:00",
+          "end": "19:00"
+        },
+        {
+          "day": 2,
+          "start": "07:00",
+          "end": "19:00"
+        },
+        {
+          "day": 3,
+          "start": "07:00",
+          "end": "19:00"
+        },
+        {
+          "day": 4,
+          "start": "07:00",
+          "end": "19:00"
+        },
+        {
+          "day": 5,
+          "start": "07:00",
+          "end": "19:00"
+        },
+        {
+          "day": 6,
+          "start": "07:00",
+          "end": "19:00"
+        }
+      ]
+    }
+  ],
+  "restaurantStaff": [
+    {
+      "id": "r-marco",
+      "name": "Marco Ruiz",
+      "role": "Cook",
+      "teamId": "restaurant",
+      "maxHours": 40,
+      "minRestHours": 8,
+      "recentExtraShifts": 2,
+      "availability": [
+        {
+          "day": 0,
+          "start": "10:00",
+          "end": "23:00"
+        },
+        {
+          "day": 1,
+          "start": "10:00",
+          "end": "23:00"
+        },
+        {
+          "day": 2,
+          "start": "10:00",
+          "end": "23:00"
+        },
+        {
+          "day": 3,
+          "start": "10:00",
+          "end": "23:00"
+        },
+        {
+          "day": 4,
+          "start": "10:00",
+          "end": "23:00"
+        },
+        {
+          "day": 5,
+          "start": "10:00",
+          "end": "23:00"
+        },
+        {
+          "day": 6,
+          "start": "10:00",
+          "end": "23:00"
+        }
+      ]
+    },
+    {
+      "id": "r-nina",
+      "name": "Nina Patel",
+      "role": "Cook",
+      "teamId": "restaurant",
+      "maxHours": 40,
+      "minRestHours": 8,
+      "recentExtraShifts": 0,
+      "availability": [
+        {
+          "day": 0,
+          "start": "10:00",
+          "end": "22:00"
+        },
+        {
+          "day": 1,
+          "start": "10:00",
+          "end": "22:00"
+        },
+        {
+          "day": 2,
+          "start": "10:00",
+          "end": "22:00"
+        },
+        {
+          "day": 3,
+          "start": "10:00",
+          "end": "22:00"
+        },
+        {
+          "day": 4,
+          "start": "10:00",
+          "end": "22:00"
+        },
+        {
+          "day": 5,
+          "start": "10:00",
+          "end": "22:00"
+        }
+      ]
+    },
+    {
+      "id": "r-ben",
+      "name": "Ben Carter",
+      "role": "Cook",
+      "teamId": "restaurant",
+      "maxHours": 36,
+      "minRestHours": 8,
+      "recentExtraShifts": 1,
+      "availability": [
+        {
+          "day": 0,
+          "start": "15:00",
+          "end": "23:00"
+        },
+        {
+          "day": 1,
+          "start": "15:00",
+          "end": "23:00"
+        },
+        {
+          "day": 2,
+          "start": "15:00",
+          "end": "23:00"
+        },
+        {
+          "day": 3,
+          "start": "15:00",
+          "end": "23:00"
+        },
+        {
+          "day": 4,
+          "start": "15:00",
+          "end": "23:00"
+        },
+        {
+          "day": 5,
+          "start": "15:00",
+          "end": "23:00"
+        },
+        {
+          "day": 6,
+          "start": "15:00",
+          "end": "23:00"
+        }
+      ]
+    },
+    {
+      "id": "r-keisha",
+      "name": "Keisha Brown",
+      "role": "Server",
+      "teamId": "restaurant",
+      "maxHours": 32,
+      "minRestHours": 8,
+      "recentExtraShifts": 0,
+      "availability": [
+        {
+          "day": 1,
+          "start": "10:00",
+          "end": "22:00"
+        },
+        {
+          "day": 2,
+          "start": "10:00",
+          "end": "22:00"
+        },
+        {
+          "day": 3,
+          "start": "10:00",
+          "end": "22:00"
+        },
+        {
+          "day": 4,
+          "start": "10:00",
+          "end": "22:00"
+        },
+        {
+          "day": 5,
+          "start": "10:00",
+          "end": "22:00"
+        },
+        {
+          "day": 6,
+          "start": "10:00",
+          "end": "22:00"
+        }
+      ]
+    },
+    {
+      "id": "r-jonah",
+      "name": "Jonah Lee",
+      "role": "Server",
+      "teamId": "restaurant",
+      "maxHours": 36,
+      "minRestHours": 8,
+      "recentExtraShifts": 3,
+      "availability": [
+        {
+          "day": 0,
+          "start": "10:00",
+          "end": "23:00"
+        },
+        {
+          "day": 1,
+          "start": "10:00",
+          "end": "23:00"
+        },
+        {
+          "day": 2,
+          "start": "10:00",
+          "end": "23:00"
+        },
+        {
+          "day": 3,
+          "start": "10:00",
+          "end": "23:00"
+        },
+        {
+          "day": 4,
+          "start": "10:00",
+          "end": "23:00"
+        },
+        {
+          "day": 5,
+          "start": "10:00",
+          "end": "23:00"
+        },
+        {
+          "day": 6,
+          "start": "10:00",
+          "end": "23:00"
+        }
+      ]
+    },
+    {
+      "id": "r-amira",
+      "name": "Amira Sol",
+      "role": "Server",
+      "teamId": "restaurant",
+      "maxHours": 32,
+      "minRestHours": 8,
+      "recentExtraShifts": 1,
+      "availability": [
+        {
+          "day": 0,
+          "start": "16:00",
+          "end": "23:00"
+        },
+        {
+          "day": 1,
+          "start": "16:00",
+          "end": "23:00"
+        },
+        {
+          "day": 2,
+          "start": "16:00",
+          "end": "23:00"
+        },
+        {
+          "day": 3,
+          "start": "16:00",
+          "end": "23:00"
+        },
+        {
+          "day": 4,
+          "start": "16:00",
+          "end": "23:00"
+        },
+        {
+          "day": 5,
+          "start": "16:00",
+          "end": "23:00"
+        },
+        {
+          "day": 6,
+          "start": "16:00",
+          "end": "23:00"
+        }
+      ]
+    },
+    {
+      "id": "r-paul",
+      "name": "Paul Nguyen",
+      "role": "Server",
+      "teamId": "restaurant",
+      "maxHours": 40,
+      "minRestHours": 8,
+      "recentExtraShifts": 0,
+      "availability": [
+        {
+          "day": 0,
+          "start": "10:00",
+          "end": "22:00"
+        },
+        {
+          "day": 1,
+          "start": "10:00",
+          "end": "22:00"
+        },
+        {
+          "day": 2,
+          "start": "10:00",
+          "end": "22:00"
+        },
+        {
+          "day": 3,
+          "start": "10:00",
+          "end": "22:00"
+        },
+        {
+          "day": 4,
+          "start": "10:00",
+          "end": "22:00"
+        }
+      ]
+    },
+    {
+      "id": "r-rita",
+      "name": "Rita Gomez",
+      "role": "Host",
+      "teamId": "restaurant",
+      "maxHours": 32,
+      "minRestHours": 8,
+      "recentExtraShifts": 0,
+      "availability": [
+        {
+          "day": 0,
+          "start": "10:00",
+          "end": "22:00"
+        },
+        {
+          "day": 1,
+          "start": "10:00",
+          "end": "22:00"
+        },
+        {
+          "day": 2,
+          "start": "10:00",
+          "end": "22:00"
+        },
+        {
+          "day": 3,
+          "start": "10:00",
+          "end": "22:00"
+        },
+        {
+          "day": 4,
+          "start": "10:00",
+          "end": "22:00"
+        },
+        {
+          "day": 5,
+          "start": "10:00",
+          "end": "22:00"
+        }
+      ]
+    },
+    {
+      "id": "r-owen",
+      "name": "Owen Clark",
+      "role": "Host",
+      "teamId": "restaurant",
+      "maxHours": 28,
+      "minRestHours": 8,
+      "recentExtraShifts": 1,
+      "availability": [
+        {
+          "day": 0,
+          "start": "16:00",
+          "end": "23:00"
+        },
+        {
+          "day": 1,
+          "start": "16:00",
+          "end": "23:00"
+        },
+        {
+          "day": 2,
+          "start": "16:00",
+          "end": "23:00"
+        },
+        {
+          "day": 3,
+          "start": "16:00",
+          "end": "23:00"
+        },
+        {
+          "day": 4,
+          "start": "16:00",
+          "end": "23:00"
+        },
+        {
+          "day": 5,
+          "start": "16:00",
+          "end": "23:00"
+        },
+        {
+          "day": 6,
+          "start": "16:00",
+          "end": "23:00"
+        }
+      ]
+    },
+    {
+      "id": "r-sasha",
+      "name": "Sasha Kim",
+      "role": "Host",
+      "teamId": "restaurant",
+      "maxHours": 32,
+      "minRestHours": 8,
+      "recentExtraShifts": 2,
+      "availability": [
+        {
+          "day": 0,
+          "start": "10:00",
+          "end": "22:00"
+        },
+        {
+          "day": 1,
+          "start": "10:00",
+          "end": "22:00"
+        },
+        {
+          "day": 2,
+          "start": "10:00",
+          "end": "22:00"
+        },
+        {
+          "day": 3,
+          "start": "10:00",
+          "end": "22:00"
+        },
+        {
+          "day": 4,
+          "start": "10:00",
+          "end": "22:00"
+        },
+        {
+          "day": 5,
+          "start": "10:00",
+          "end": "22:00"
+        },
+        {
+          "day": 6,
+          "start": "10:00",
+          "end": "22:00"
+        }
+      ]
+    },
+    {
+      "id": "r-luis",
+      "name": "Luis Romero",
+      "role": "Cook",
+      "teamId": "restaurant",
+      "maxHours": 40,
+      "minRestHours": 8,
+      "recentExtraShifts": 0,
+      "availability": [
+        {
+          "day": 0,
+          "start": "10:00",
+          "end": "18:00"
+        },
+        {
+          "day": 1,
+          "start": "10:00",
+          "end": "18:00"
+        },
+        {
+          "day": 2,
+          "start": "10:00",
+          "end": "18:00"
+        },
+        {
+          "day": 3,
+          "start": "10:00",
+          "end": "18:00"
+        },
+        {
+          "day": 4,
+          "start": "10:00",
+          "end": "18:00"
+        }
+      ]
+    },
+    {
+      "id": "r-ivy",
+      "name": "Ivy Chen",
+      "role": "Server",
+      "teamId": "restaurant",
+      "maxHours": 30,
+      "minRestHours": 8,
+      "recentExtraShifts": 0,
+      "availability": [
+        {
+          "day": 0,
+          "start": "10:00",
+          "end": "16:00"
+        },
+        {
+          "day": 2,
+          "start": "10:00",
+          "end": "16:00"
+        },
+        {
+          "day": 4,
+          "start": "10:00",
+          "end": "16:00"
+        },
+        {
+          "day": 5,
+          "start": "10:00",
+          "end": "16:00"
+        },
+        {
+          "day": 6,
+          "start": "10:00",
+          "end": "16:00"
+        }
+      ]
+    }
+  ],
+  "clinicShifts": [
+    {
+      "id": "c-mon-rn-am",
+      "teamId": "clinic",
+      "date": "2026-12-28",
+      "start": "07:00",
+      "end": "15:00",
+      "role": "RN",
+      "assignedStaffId": "c-maria",
+      "originalStaffId": "c-maria"
+    },
+    {
+      "id": "c-mon-rn-pm",
+      "teamId": "clinic",
+      "date": "2026-12-28",
+      "start": "15:00",
+      "end": "23:00",
+      "role": "RN",
+      "assignedStaffId": "c-luis",
+      "originalStaffId": "c-luis"
+    },
+    {
+      "id": "c-mon-ma-am",
+      "teamId": "clinic",
+      "date": "2026-12-28",
+      "start": "07:00",
+      "end": "15:00",
+      "role": "MA",
+      "assignedStaffId": "c-chris",
+      "originalStaffId": "c-chris"
+    },
+    {
+      "id": "c-mon-ma-pm",
+      "teamId": "clinic",
+      "date": "2026-12-28",
+      "start": "12:00",
+      "end": "20:00",
+      "role": "MA",
+      "assignedStaffId": "c-aisha",
+      "originalStaffId": "c-aisha"
+    },
+    {
+      "id": "c-mon-fd-am",
+      "teamId": "clinic",
+      "date": "2026-12-28",
+      "start": "07:00",
+      "end": "15:00",
+      "role": "Front Desk",
+      "assignedStaffId": "c-omar",
+      "originalStaffId": "c-omar"
+    },
+    {
+      "id": "c-mon-fd-pm",
+      "teamId": "clinic",
+      "date": "2026-12-28",
+      "start": "11:00",
+      "end": "19:00",
+      "role": "Front Desk",
+      "assignedStaffId": "c-lily",
+      "originalStaffId": "c-lily"
+    },
+    {
+      "id": "c-tue-rn-am",
+      "teamId": "clinic",
+      "date": "2026-12-29",
+      "start": "07:00",
+      "end": "15:00",
+      "role": "RN",
+      "assignedStaffId": "c-maria",
+      "originalStaffId": "c-maria"
+    },
+    {
+      "id": "c-tue-rn-pm",
+      "teamId": "clinic",
+      "date": "2026-12-29",
+      "start": "15:00",
+      "end": "23:00",
+      "role": "RN",
+      "assignedStaffId": "c-james",
+      "originalStaffId": "c-james"
+    },
+    {
+      "id": "c-tue-ma-am",
+      "teamId": "clinic",
+      "date": "2026-12-29",
+      "start": "07:00",
+      "end": "15:00",
+      "role": "MA",
+      "assignedStaffId": "c-diego",
+      "originalStaffId": "c-diego"
+    },
+    {
+      "id": "c-tue-ma-pm",
+      "teamId": "clinic",
+      "date": "2026-12-29",
+      "start": "12:00",
+      "end": "20:00",
+      "role": "MA",
+      "assignedStaffId": "c-hannah",
+      "originalStaffId": "c-hannah"
+    },
+    {
+      "id": "c-tue-fd-am",
+      "teamId": "clinic",
+      "date": "2026-12-29",
+      "start": "07:00",
+      "end": "15:00",
+      "role": "Front Desk",
+      "assignedStaffId": "c-noah",
+      "originalStaffId": "c-noah"
+    },
+    {
+      "id": "c-tue-fd-pm",
+      "teamId": "clinic",
+      "date": "2026-12-29",
+      "start": "11:00",
+      "end": "19:00",
+      "role": "Front Desk",
+      "assignedStaffId": "c-lily",
+      "originalStaffId": "c-lily"
+    },
+    {
+      "id": "c-wed-rn-am",
+      "teamId": "clinic",
+      "date": "2026-12-30",
+      "start": "07:00",
+      "end": "15:00",
+      "role": "RN",
+      "assignedStaffId": "c-elena",
+      "originalStaffId": "c-elena"
+    },
+    {
+      "id": "c-wed-rn-pm",
+      "teamId": "clinic",
+      "date": "2026-12-30",
+      "start": "15:00",
+      "end": "23:00",
+      "role": "RN",
+      "assignedStaffId": "c-luis",
+      "originalStaffId": "c-luis"
+    },
+    {
+      "id": "c-wed-ma-am",
+      "teamId": "clinic",
+      "date": "2026-12-30",
+      "start": "07:00",
+      "end": "15:00",
+      "role": "MA",
+      "assignedStaffId": "c-chris",
+      "originalStaffId": "c-chris"
+    },
+    {
+      "id": "c-wed-ma-pm",
+      "teamId": "clinic",
+      "date": "2026-12-30",
+      "start": "12:00",
+      "end": "20:00",
+      "role": "MA",
+      "assignedStaffId": "c-aisha",
+      "originalStaffId": "c-aisha"
+    },
+    {
+      "id": "c-wed-fd-am",
+      "teamId": "clinic",
+      "date": "2026-12-30",
+      "start": "07:00",
+      "end": "15:00",
+      "role": "Front Desk",
+      "assignedStaffId": "c-omar",
+      "originalStaffId": "c-omar"
+    },
+    {
+      "id": "c-wed-fd-pm",
+      "teamId": "clinic",
+      "date": "2026-12-30",
+      "start": "11:00",
+      "end": "19:00",
+      "role": "Front Desk",
+      "assignedStaffId": "c-lily",
+      "originalStaffId": "c-lily"
+    },
+    {
+      "id": "c-thu-rn-am",
+      "teamId": "clinic",
+      "date": "2026-12-31",
+      "start": "07:00",
+      "end": "15:00",
+      "role": "RN",
+      "assignedStaffId": "c-elena",
+      "originalStaffId": "c-elena"
+    },
+    {
+      "id": "c-thu-rn-am2",
+      "teamId": "clinic",
+      "date": "2026-12-31",
+      "start": "07:00",
+      "end": "15:00",
+      "role": "RN",
+      "assignedStaffId": "c-maria",
+      "originalStaffId": "c-maria"
+    },
+    {
+      "id": "c-thu-rn-mid",
+      "teamId": "clinic",
+      "date": "2026-12-31",
+      "start": "11:00",
+      "end": "19:00",
+      "role": "RN",
+      "assignedStaffId": "c-priya",
+      "originalStaffId": "c-priya"
+    },
+    {
+      "id": "c-thu-rn-pm",
+      "teamId": "clinic",
+      "date": "2026-12-31",
+      "start": "15:00",
+      "end": "23:00",
+      "role": "RN",
+      "assignedStaffId": "c-james",
+      "originalStaffId": "c-james"
+    },
+    {
+      "id": "c-thu-ma-am",
+      "teamId": "clinic",
+      "date": "2026-12-31",
+      "start": "07:00",
+      "end": "15:00",
+      "role": "MA",
+      "assignedStaffId": "c-diego",
+      "originalStaffId": "c-diego"
+    },
+    {
+      "id": "c-thu-ma-pm",
+      "teamId": "clinic",
+      "date": "2026-12-31",
+      "start": "12:00",
+      "end": "20:00",
+      "role": "MA",
+      "assignedStaffId": "c-hannah",
+      "originalStaffId": "c-hannah"
+    },
+    {
+      "id": "c-thu-fd-am",
+      "teamId": "clinic",
+      "date": "2026-12-31",
+      "start": "07:00",
+      "end": "15:00",
+      "role": "Front Desk",
+      "assignedStaffId": "c-noah",
+      "originalStaffId": "c-noah"
+    },
+    {
+      "id": "c-thu-fd-pm",
+      "teamId": "clinic",
+      "date": "2026-12-31",
+      "start": "11:00",
+      "end": "19:00",
+      "role": "Front Desk",
+      "assignedStaffId": "c-omar",
+      "originalStaffId": "c-omar"
+    },
+    {
+      "id": "c-fri-rn-am",
+      "teamId": "clinic",
+      "date": "2027-01-01",
+      "start": "07:00",
+      "end": "15:00",
+      "role": "RN",
+      "assignedStaffId": "c-maria",
+      "originalStaffId": "c-maria"
+    },
+    {
+      "id": "c-fri-rn-pm",
+      "teamId": "clinic",
+      "date": "2027-01-01",
+      "start": "15:00",
+      "end": "23:00",
+      "role": "RN",
+      "assignedStaffId": "c-priya",
+      "originalStaffId": "c-priya"
+    },
+    {
+      "id": "c-fri-ma-am",
+      "teamId": "clinic",
+      "date": "2027-01-01",
+      "start": "07:00",
+      "end": "15:00",
+      "role": "MA",
+      "assignedStaffId": "c-chris",
+      "originalStaffId": "c-chris"
+    },
+    {
+      "id": "c-fri-ma-pm",
+      "teamId": "clinic",
+      "date": "2027-01-01",
+      "start": "12:00",
+      "end": "20:00",
+      "role": "MA",
+      "assignedStaffId": "c-aisha",
+      "originalStaffId": "c-aisha"
+    },
+    {
+      "id": "c-fri-fd-am",
+      "teamId": "clinic",
+      "date": "2027-01-01",
+      "start": "07:00",
+      "end": "15:00",
+      "role": "Front Desk",
+      "assignedStaffId": "c-lily",
+      "originalStaffId": "c-lily"
+    },
+    {
+      "id": "c-fri-fd-pm",
+      "teamId": "clinic",
+      "date": "2027-01-01",
+      "start": "11:00",
+      "end": "19:00",
+      "role": "Front Desk",
+      "assignedStaffId": "c-noah",
+      "originalStaffId": "c-noah"
+    },
+    {
+      "id": "c-sat-rn-am",
+      "teamId": "clinic",
+      "date": "2027-01-02",
+      "start": "07:00",
+      "end": "15:00",
+      "role": "RN",
+      "assignedStaffId": "c-james",
+      "originalStaffId": "c-james"
+    },
+    {
+      "id": "c-sat-rn-pm",
+      "teamId": "clinic",
+      "date": "2027-01-02",
+      "start": "15:00",
+      "end": "23:00",
+      "role": "RN",
+      "assignedStaffId": "c-priya",
+      "originalStaffId": "c-priya"
+    },
+    {
+      "id": "c-sat-ma-am",
+      "teamId": "clinic",
+      "date": "2027-01-02",
+      "start": "07:00",
+      "end": "15:00",
+      "role": "MA",
+      "assignedStaffId": "c-diego",
+      "originalStaffId": "c-diego"
+    },
+    {
+      "id": "c-sat-fd-am",
+      "teamId": "clinic",
+      "date": "2027-01-02",
+      "start": "07:00",
+      "end": "15:00",
+      "role": "Front Desk",
+      "assignedStaffId": "c-noah",
+      "originalStaffId": "c-noah"
+    },
+    {
+      "id": "c-sun-rn-am",
+      "teamId": "clinic",
+      "date": "2027-01-03",
+      "start": "07:00",
+      "end": "15:00",
+      "role": "RN",
+      "assignedStaffId": "c-luis",
+      "originalStaffId": "c-luis"
+    },
+    {
+      "id": "c-sun-rn-pm",
+      "teamId": "clinic",
+      "date": "2027-01-03",
+      "start": "15:00",
+      "end": "23:00",
+      "role": "RN",
+      "assignedStaffId": "c-elena",
+      "originalStaffId": "c-elena"
+    },
+    {
+      "id": "c-sun-ma-am",
+      "teamId": "clinic",
+      "date": "2027-01-03",
+      "start": "07:00",
+      "end": "15:00",
+      "role": "MA",
+      "assignedStaffId": "c-hannah",
+      "originalStaffId": "c-hannah"
+    },
+    {
+      "id": "c-sun-fd-am",
+      "teamId": "clinic",
+      "date": "2027-01-03",
+      "start": "07:00",
+      "end": "15:00",
+      "role": "Front Desk",
+      "assignedStaffId": "c-noah",
+      "originalStaffId": "c-noah"
+    }
+  ],
+  "restaurantShifts": [
+    {
+      "id": "r-mon-cook-am",
+      "teamId": "restaurant",
+      "date": "2026-12-28",
+      "start": "10:00",
+      "end": "16:00",
+      "role": "Cook",
+      "assignedStaffId": "r-nina",
+      "originalStaffId": "r-nina"
+    },
+    {
+      "id": "r-mon-cook-pm",
+      "teamId": "restaurant",
+      "date": "2026-12-28",
+      "start": "16:00",
+      "end": "23:00",
+      "role": "Cook",
+      "assignedStaffId": "r-marco",
+      "originalStaffId": "r-marco"
+    },
+    {
+      "id": "r-mon-srv-am",
+      "teamId": "restaurant",
+      "date": "2026-12-28",
+      "start": "10:00",
+      "end": "16:00",
+      "role": "Server",
+      "assignedStaffId": "r-paul",
+      "originalStaffId": "r-paul"
+    },
+    {
+      "id": "r-mon-srv-pm",
+      "teamId": "restaurant",
+      "date": "2026-12-28",
+      "start": "16:00",
+      "end": "23:00",
+      "role": "Server",
+      "assignedStaffId": "r-jonah",
+      "originalStaffId": "r-jonah"
+    },
+    {
+      "id": "r-mon-host",
+      "teamId": "restaurant",
+      "date": "2026-12-28",
+      "start": "16:00",
+      "end": "22:00",
+      "role": "Host",
+      "assignedStaffId": "r-rita",
+      "originalStaffId": "r-rita"
+    },
+    {
+      "id": "r-tue-cook-am",
+      "teamId": "restaurant",
+      "date": "2026-12-29",
+      "start": "10:00",
+      "end": "16:00",
+      "role": "Cook",
+      "assignedStaffId": "r-luis",
+      "originalStaffId": "r-luis"
+    },
+    {
+      "id": "r-tue-cook-pm",
+      "teamId": "restaurant",
+      "date": "2026-12-29",
+      "start": "16:00",
+      "end": "23:00",
+      "role": "Cook",
+      "assignedStaffId": "r-ben",
+      "originalStaffId": "r-ben"
+    },
+    {
+      "id": "r-tue-srv-am",
+      "teamId": "restaurant",
+      "date": "2026-12-29",
+      "start": "10:00",
+      "end": "16:00",
+      "role": "Server",
+      "assignedStaffId": "r-keisha",
+      "originalStaffId": "r-keisha"
+    },
+    {
+      "id": "r-tue-srv-pm",
+      "teamId": "restaurant",
+      "date": "2026-12-29",
+      "start": "16:00",
+      "end": "23:00",
+      "role": "Server",
+      "assignedStaffId": "r-amira",
+      "originalStaffId": "r-amira"
+    },
+    {
+      "id": "r-tue-host",
+      "teamId": "restaurant",
+      "date": "2026-12-29",
+      "start": "10:00",
+      "end": "16:00",
+      "role": "Host",
+      "assignedStaffId": "r-sasha",
+      "originalStaffId": "r-sasha"
+    },
+    {
+      "id": "r-wed-cook-am",
+      "teamId": "restaurant",
+      "date": "2026-12-30",
+      "start": "10:00",
+      "end": "16:00",
+      "role": "Cook",
+      "assignedStaffId": "r-nina",
+      "originalStaffId": "r-nina"
+    },
+    {
+      "id": "r-wed-cook-pm",
+      "teamId": "restaurant",
+      "date": "2026-12-30",
+      "start": "16:00",
+      "end": "23:00",
+      "role": "Cook",
+      "assignedStaffId": "r-marco",
+      "originalStaffId": "r-marco"
+    },
+    {
+      "id": "r-wed-srv-am",
+      "teamId": "restaurant",
+      "date": "2026-12-30",
+      "start": "10:00",
+      "end": "16:00",
+      "role": "Server",
+      "assignedStaffId": "r-ivy",
+      "originalStaffId": "r-ivy"
+    },
+    {
+      "id": "r-wed-srv-pm",
+      "teamId": "restaurant",
+      "date": "2026-12-30",
+      "start": "16:00",
+      "end": "23:00",
+      "role": "Server",
+      "assignedStaffId": "r-jonah",
+      "originalStaffId": "r-jonah"
+    },
+    {
+      "id": "r-wed-host",
+      "teamId": "restaurant",
+      "date": "2026-12-30",
+      "start": "16:00",
+      "end": "22:00",
+      "role": "Host",
+      "assignedStaffId": "r-owen",
+      "originalStaffId": "r-owen"
+    },
+    {
+      "id": "r-thu-cook-am",
+      "teamId": "restaurant",
+      "date": "2026-12-31",
+      "start": "10:00",
+      "end": "16:00",
+      "role": "Cook",
+      "assignedStaffId": "r-luis",
+      "originalStaffId": "r-luis"
+    },
+    {
+      "id": "r-thu-cook-pm",
+      "teamId": "restaurant",
+      "date": "2026-12-31",
+      "start": "16:00",
+      "end": "23:00",
+      "role": "Cook",
+      "assignedStaffId": "r-ben",
+      "originalStaffId": "r-ben"
+    },
+    {
+      "id": "r-thu-srv-am",
+      "teamId": "restaurant",
+      "date": "2026-12-31",
+      "start": "10:00",
+      "end": "16:00",
+      "role": "Server",
+      "assignedStaffId": "r-keisha",
+      "originalStaffId": "r-keisha"
+    },
+    {
+      "id": "r-thu-srv-pm",
+      "teamId": "restaurant",
+      "date": "2026-12-31",
+      "start": "16:00",
+      "end": "23:00",
+      "role": "Server",
+      "assignedStaffId": "r-amira",
+      "originalStaffId": "r-amira"
+    },
+    {
+      "id": "r-thu-host",
+      "teamId": "restaurant",
+      "date": "2026-12-31",
+      "start": "16:00",
+      "end": "22:00",
+      "role": "Host",
+      "assignedStaffId": "r-sasha",
+      "originalStaffId": "r-sasha"
+    },
+    {
+      "id": "r-fri-cook-am",
+      "teamId": "restaurant",
+      "date": "2027-01-01",
+      "start": "10:00",
+      "end": "16:00",
+      "role": "Cook",
+      "assignedStaffId": "r-nina",
+      "originalStaffId": "r-nina"
+    },
+    {
+      "id": "r-fri-cook-pm",
+      "teamId": "restaurant",
+      "date": "2027-01-01",
+      "start": "16:00",
+      "end": "23:00",
+      "role": "Cook",
+      "assignedStaffId": "r-marco",
+      "originalStaffId": "r-marco"
+    },
+    {
+      "id": "r-fri-srv-am",
+      "teamId": "restaurant",
+      "date": "2027-01-01",
+      "start": "10:00",
+      "end": "16:00",
+      "role": "Server",
+      "assignedStaffId": "r-paul",
+      "originalStaffId": "r-paul"
+    },
+    {
+      "id": "r-fri-srv-pm",
+      "teamId": "restaurant",
+      "date": "2027-01-01",
+      "start": "16:00",
+      "end": "23:00",
+      "role": "Server",
+      "assignedStaffId": "r-jonah",
+      "originalStaffId": "r-jonah"
+    },
+    {
+      "id": "r-fri-host",
+      "teamId": "restaurant",
+      "date": "2027-01-01",
+      "start": "10:00",
+      "end": "16:00",
+      "role": "Host",
+      "assignedStaffId": "r-rita",
+      "originalStaffId": "r-rita"
+    },
+    {
+      "id": "r-sat-cook-am",
+      "teamId": "restaurant",
+      "date": "2027-01-02",
+      "start": "10:00",
+      "end": "16:00",
+      "role": "Cook",
+      "assignedStaffId": "r-nina",
+      "originalStaffId": "r-nina"
+    },
+    {
+      "id": "r-sat-cook-pm",
+      "teamId": "restaurant",
+      "date": "2027-01-02",
+      "start": "16:00",
+      "end": "23:00",
+      "role": "Cook",
+      "assignedStaffId": "r-marco",
+      "originalStaffId": "r-marco"
+    },
+    {
+      "id": "r-sat-srv-am",
+      "teamId": "restaurant",
+      "date": "2027-01-02",
+      "start": "10:00",
+      "end": "16:00",
+      "role": "Server",
+      "assignedStaffId": "r-ivy",
+      "originalStaffId": "r-ivy"
+    },
+    {
+      "id": "r-sat-srv-pm",
+      "teamId": "restaurant",
+      "date": "2027-01-02",
+      "start": "16:00",
+      "end": "23:00",
+      "role": "Server",
+      "assignedStaffId": "r-keisha",
+      "originalStaffId": "r-keisha"
+    },
+    {
+      "id": "r-sat-host",
+      "teamId": "restaurant",
+      "date": "2027-01-02",
+      "start": "16:00",
+      "end": "22:00",
+      "role": "Host",
+      "assignedStaffId": "r-owen",
+      "originalStaffId": "r-owen"
+    },
+    {
+      "id": "r-sun-cook-am",
+      "teamId": "restaurant",
+      "date": "2027-01-03",
+      "start": "10:00",
+      "end": "16:00",
+      "role": "Cook",
+      "assignedStaffId": "r-nina",
+      "originalStaffId": "r-nina"
+    },
+    {
+      "id": "r-sun-cook-pm",
+      "teamId": "restaurant",
+      "date": "2027-01-03",
+      "start": "16:00",
+      "end": "23:00",
+      "role": "Cook",
+      "assignedStaffId": "r-ben",
+      "originalStaffId": "r-ben"
+    },
+    {
+      "id": "r-sun-srv-am",
+      "teamId": "restaurant",
+      "date": "2027-01-03",
+      "start": "10:00",
+      "end": "16:00",
+      "role": "Server",
+      "assignedStaffId": "r-ivy",
+      "originalStaffId": "r-ivy"
+    },
+    {
+      "id": "r-sun-srv-pm",
+      "teamId": "restaurant",
+      "date": "2027-01-03",
+      "start": "16:00",
+      "end": "23:00",
+      "role": "Server",
+      "assignedStaffId": "r-jonah",
+      "originalStaffId": "r-jonah"
+    },
+    {
+      "id": "r-sun-host",
+      "teamId": "restaurant",
+      "date": "2027-01-03",
+      "start": "10:00",
+      "end": "16:00",
+      "role": "Host",
+      "assignedStaffId": "r-sasha",
+      "originalStaffId": "r-sasha"
+    }
+  ],
+  "swaps": [
+    {
+      "id": "swap-demo-1",
+      "teamId": "clinic",
+      "fromStaffId": "c-chris",
+      "fromShiftId": "c-wed-ma-am",
+      "toStaffId": "c-aisha",
+      "toShiftId": "c-wed-ma-pm",
+      "note": "Chris has a morning appointment and can take the afternoon MA shift.",
+      "status": "pending",
+      "createdAt": "2026-12-27T15:04:00.000Z"
+    }
+  ],
+  "audit": [
+    {
+      "id": "audit-seed",
+      "teamId": "clinic",
+      "timestamp": "2026-12-27T12:00:00.000Z",
+      "actor": "System",
+      "action": "seed",
+      "details": "Loaded the Harbor Street Clinic demo week of 28 Dec 2026."
+    }
+  ],
+  "weekStart": "2026-12-28"
+}

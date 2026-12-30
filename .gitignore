@@ -12,6 +12,16 @@ dist
 dist-ssr
 *.local
 
+# Laravel
+server/.env
+server/vendor
+server/node_modules
+server/database/*.sqlite
+server/storage/*.key
+server/storage/app/backups
+server/storage/logs
+backups
+
 # Editor directories and files
 .vscode/*
 !.vscode/extensions.json
