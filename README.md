@@ -1,2 +1,99 @@
-# shiftbridge
-ShiftBridge: fair, explainable shift coverage and swap-chain planning for small teams.
+# ShiftBridge
+
+Fair, explainable shift coverage and swap-chain planning for small clinics, restaurants, and shops.
+
+**Live demo:** LIVE_DEMO_URL
+
+## Problem
+
+Small teams still coordinate the week in a group chat. When someone calls out, the manager texts whoever answers first. The same reliable people pick up extra shifts, overtime piles up, and rest rules get ignored because the shift starts in an hour.
+
+## Solution
+
+ShiftBridge is a mobile-friendly web app for a ~12-person team. It keeps the weekly schedule, availability, max hours, and minimum rest in one place. A manager can pick a shift or paste a plain-language message such as `Maria can't make Tuesday 7-3`. The engine ranks eligible replacements, explains every decision, and — when nobody can cover alone — proposes a deterministic 2- or 3-person swap chain.
+
+## Features
+
+- Seeded demo teams: Harbor Street Clinic (RN / MA / Front Desk) and Nightjar Kitchen (Cook / Server / Host)
+- Weekly schedule with availability, max hours, and minimum rest between shifts
+- CSV import, sample file at [`/public/sample-schedule.csv`](public/sample-schedule.csv), and **Reset demo data**
+- Call-out flow with a rule-based message parser (no external API)
+- Replacement ranking by role match, availability, rest, weekly hours, overtime risk, and fairness
+- Per-candidate “why” explanations and disqualified candidates with reasons
+- Swap-chain search when no single replacement is eligible
+- Staff swap offers, manager approve/decline, schedule updates, and an audit log
+- Fairness dashboard with hours, overtime risk, and extra-shift bars
+- State persisted in `localStorage`
+
+## Architecture
+
+```mermaid
+flowchart LR
+  UI[Vue 3 views] --> Store[localStorage state]
+  UI --> Engine[src/engine pure TypeScript]
+  Engine --> Rank[Ranking and constraints]
+  Engine --> Chains[Swap-chain search]
+  Engine --> Parse[CSV and message parsers]
+  Engine --> Fair[Fairness summary]
+  Rank --> UI
+  Chains --> UI
+  Parse --> UI
+  Fair --> UI
+```
+
+The UI never encodes scheduling rules. Views call `src/engine`, which is covered by Vitest.
+
+## How the swap-chain algorithm works
+
+1. Rank every teammate against the open shift. If anyone is eligible, stop. Direct coverage is simpler and fairer.
+2. If nobody is eligible, look for a **2-person chain**. Find a coworker `B` who could take the open shift after dropping one of their own shifts `T`. Then find `A` who can take `T` under the same hard rules.
+3. If no 2-person chain exists, look for a **3-person chain**: `A` takes `B`'s blocking shift, `B` takes `C`'s blocking shift, and `C` takes the open shift.
+4. Search order is deterministic: staff ids, then shift date/start/id. The same roster always produces the same chain list.
+5. Each chain is explained step by step so a manager can see why the reassignment unlocks coverage.
+
+Hard rules are never relaxed: role, availability window, overlap, minimum rest, and weekly max hours.
+
+## Tech stack
+
+- Vite, Vue 3, TypeScript
+- Clean CSS, no chart library
+- Vitest for engine tests
+- ESLint + vue-tsc
+- Playwright for screenshot capture
+
+## Run and test
+
+```bash
+npm install
+npm run dev
+npm test
+npm run lint
+npm run typecheck
+npm run build
+```
+
+Sample CSV: start the app and use **Data → Download sample CSV**, or open `/sample-schedule.csv`.
+
+## Screenshots
+
+Desktop and mobile captures of the key screens live in [`docs/screenshots`](docs/screenshots).
+
+- Schedule: `docs/screenshots/schedule-desktop.png`, `docs/screenshots/schedule-mobile.png`
+- Call-out and swap chains: `docs/screenshots/callout-desktop.png`, `docs/screenshots/callout-mobile.png`
+- Swaps: `docs/screenshots/swaps-desktop.png`, `docs/screenshots/swaps-mobile.png`
+- Fairness: `docs/screenshots/fairness-desktop.png`, `docs/screenshots/fairness-mobile.png`
+- CSV import: `docs/screenshots/data-desktop.png`, `docs/screenshots/data-mobile.png`
+
+## Future scope
+
+- Laravel API for shared team state, auth, and multi-manager clinics
+- SMS integration so call-outs and swap offers leave the group chat
+- Multi-location float pools with travel-time rest rules
+
+## AI assistance
+
+This project was built with AI coding agents directed by Delique Allen.
+
+## License
+
+MIT © 2026 Delique Allen. See [LICENSE](LICENSE).

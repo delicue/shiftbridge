@@ -1,0 +1,41 @@
+date,start,end,role,staff_name
+2026-12-28,07:00,15:00,RN,Maria Santos
+2026-12-28,15:00,23:00,RN,Luis Ortega
+2026-12-28,07:00,15:00,MA,Chris Nguyen
+2026-12-28,12:00,20:00,MA,Aisha Rahman
+2026-12-28,07:00,15:00,Front Desk,Omar Haddad
+2026-12-28,11:00,19:00,Front Desk,Lily Chen
+2026-12-29,07:00,15:00,RN,Maria Santos
+2026-12-29,15:00,23:00,RN,James Okonkwo
+2026-12-29,07:00,15:00,MA,Diego Morales
+2026-12-29,12:00,20:00,MA,Hannah Brooks
+2026-12-29,07:00,15:00,Front Desk,Noah Williams
+2026-12-29,11:00,19:00,Front Desk,Lily Chen
+2026-12-30,07:00,15:00,RN,Elena Vasquez
+2026-12-30,15:00,23:00,RN,Luis Ortega
+2026-12-30,07:00,15:00,MA,Chris Nguyen
+2026-12-30,12:00,20:00,MA,Aisha Rahman
+2026-12-30,07:00,15:00,Front Desk,Omar Haddad
+2026-12-30,11:00,19:00,Front Desk,Lily Chen
+2026-12-31,07:00,15:00,RN,Elena Vasquez
+2026-12-31,07:00,15:00,RN,Maria Santos
+2026-12-31,11:00,19:00,RN,Priya Shah
+2026-12-31,15:00,23:00,RN,James Okonkwo
+2026-12-31,07:00,15:00,MA,Diego Morales
+2026-12-31,12:00,20:00,MA,Hannah Brooks
+2026-12-31,07:00,15:00,Front Desk,Noah Williams
+2026-12-31,11:00,19:00,Front Desk,Omar Haddad
+2027-01-01,07:00,15:00,RN,Maria Santos
+2027-01-01,15:00,23:00,RN,Luis Ortega
+2027-01-01,07:00,15:00,MA,Chris Nguyen
+2027-01-01,12:00,20:00,MA,Aisha Rahman
+2027-01-01,07:00,15:00,Front Desk,Omar Haddad
+2027-01-01,11:00,19:00,Front Desk,Lily Chen
+2027-01-02,07:00,15:00,RN,James Okonkwo
+2027-01-02,15:00,23:00,RN,Priya Shah
+2027-01-02,07:00,15:00,MA,Diego Morales
+2027-01-02,07:00,15:00,Front Desk,Noah Williams
+2027-01-03,07:00,15:00,RN,Luis Ortega
+2027-01-03,15:00,23:00,RN,Elena Vasquez
+2027-01-03,07:00,15:00,MA,Hannah Brooks
+2027-01-03,07:00,15:00,Front Desk,Noah Williams
