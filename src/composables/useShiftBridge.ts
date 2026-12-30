@@ -37,10 +37,11 @@ function audit(action: string, details: string, actor = 'Manager'): void {
     id: nextId('audit'),
     teamId: state.activeTeamId,
     timestamp: nowIso(),
-    actor,
-    action,
-    details,
+    actor: actor.slice(0, 80),
+    action: action.slice(0, 40),
+    details: details.slice(0, 400),
   })
+  if (state.audit.length > 300) state.audit.length = 300
 }
 
 export function useShiftBridge() {
@@ -145,6 +146,7 @@ export function useShiftBridge() {
     toShiftId: string | null
     note: string
   }): void {
+    const note = input.note.slice(0, 280)
     state.swaps.unshift({
       id: nextId('swap'),
       teamId: state.activeTeamId,
@@ -152,10 +154,11 @@ export function useShiftBridge() {
       fromShiftId: input.fromShiftId,
       toStaffId: input.toStaffId,
       toShiftId: input.toShiftId,
-      note: input.note,
+      note,
       status: 'pending',
       createdAt: nowIso(),
     })
+    if (state.swaps.length > 200) state.swaps.length = 200
     audit('swap-offer', `${staffName(input.fromStaffId)} offered a swap to ${staffName(input.toStaffId)}.`, staffName(input.fromStaffId))
   }
 

@@ -1,4 +1,6 @@
+import { csvRow } from './csvEscape'
 import { withRoleArticle } from './grammar'
+import { clip, MAX_CSV_CELL, MAX_CSV_CHARS, MAX_CSV_ROWS } from './limits'
 import { ALL_ROLES, type CsvParseResult, type Role, type Shift, type StaffMember } from './types'
 import { isValidDate, parseTimeToMinutes } from './time'
 
@@ -32,6 +34,10 @@ function normalizeHeader(value: string): string {
 
 export function parseScheduleCsv(text: string, staff: StaffMember[]): CsvParseResult {
   const errors: string[] = []
+  if (text.length > MAX_CSV_CHARS) {
+    return { ok: false, shifts: [], errors: ['CSV is too large. Use a file under 200 KB.'] }
+  }
+
   const lines = text
     .replace(/^\uFEFF/, '')
     .split(/\r?\n/)
@@ -40,6 +46,9 @@ export function parseScheduleCsv(text: string, staff: StaffMember[]): CsvParseRe
 
   if (lines.length === 0) {
     return { ok: false, shifts: [], errors: ['CSV is empty.'] }
+  }
+  if (lines.length - 1 > MAX_CSV_ROWS) {
+    return { ok: false, shifts: [], errors: [`CSV has too many rows. The limit is ${MAX_CSV_ROWS} shifts.`] }
   }
 
   const header = splitCsvLine(lines[0]).map(normalizeHeader)
@@ -65,14 +74,19 @@ export function parseScheduleCsv(text: string, staff: StaffMember[]): CsvParseRe
     const role = cells[indexOf('role')] ?? ''
     const staffName = cells[indexOf('staff_name')] ?? ''
 
-    if (!isValidDate(date)) errors.push(`Row ${rowNumber}: invalid date "${date}".`)
-    if (parseTimeToMinutes(start) === null) errors.push(`Row ${rowNumber}: invalid start time "${start}".`)
-    if (parseTimeToMinutes(end) === null) errors.push(`Row ${rowNumber}: invalid end time "${end}".`)
-    if (!ALL_ROLES.includes(role as Role)) errors.push(`Row ${rowNumber}: unknown role "${role}".`)
+    if ([date, start, end, role, staffName].some((cell) => cell.length > MAX_CSV_CELL)) {
+      errors.push(`Row ${rowNumber}: a cell is longer than ${MAX_CSV_CELL} characters.`)
+      return
+    }
+
+    if (!isValidDate(date)) errors.push(`Row ${rowNumber}: invalid date "${clip(date)}".`)
+    if (parseTimeToMinutes(start) === null) errors.push(`Row ${rowNumber}: invalid start time "${clip(start)}".`)
+    if (parseTimeToMinutes(end) === null) errors.push(`Row ${rowNumber}: invalid end time "${clip(end)}".`)
+    if (!ALL_ROLES.includes(role as Role)) errors.push(`Row ${rowNumber}: unknown role "${clip(role)}".`)
 
     const person = staff.find((member) => member.name.toLowerCase() === staffName.toLowerCase())
     if (!person) {
-      errors.push(`Row ${rowNumber}: unknown staff name "${staffName}".`)
+      errors.push(`Row ${rowNumber}: unknown staff name "${clip(staffName)}".`)
     } else if (person.role !== role) {
       errors.push(`Row ${rowNumber}: ${person.name} is ${withRoleArticle(person.role)}, not ${role}.`)
     }
@@ -98,7 +112,7 @@ export function shiftsToCsv(shifts: Shift[], staff: StaffMember[]): string {
     .sort((a, b) => a.date.localeCompare(b.date) || a.start.localeCompare(b.start) || a.id.localeCompare(b.id))
     .map((shift) => {
       const person = staff.find((member) => member.id === shift.assignedStaffId)
-      return [shift.date, shift.start, shift.end, shift.role, person?.name ?? ''].join(',')
+      return csvRow([shift.date, shift.start, shift.end, shift.role, person?.name ?? ''])
     })
   return [header, ...rows].join('\n')
 }

@@ -1,4 +1,4 @@
-import { cloneState, createSeedState, type AppState } from './engine'
+import { cloneState, createSeedState, isAppState, MAX_STORAGE_CHARS, type AppState } from './engine'
 
 const STORAGE_KEY = 'shiftbridge.v1'
 
@@ -6,10 +6,9 @@ export function loadState(): AppState {
   try {
     const raw = localStorage.getItem(STORAGE_KEY)
     if (!raw) return createSeedState()
-    const parsed = JSON.parse(raw) as AppState
-    if (parsed?.version !== 1 || !Array.isArray(parsed.staff) || !Array.isArray(parsed.shifts)) {
-      return createSeedState()
-    }
+    if (raw.length > MAX_STORAGE_CHARS) return createSeedState()
+    const parsed: unknown = JSON.parse(raw)
+    if (!isAppState(parsed)) return createSeedState()
     return parsed
   } catch {
     return createSeedState()
@@ -17,6 +16,7 @@ export function loadState(): AppState {
 }
 
 export function saveState(state: AppState): void {
+  if (!isAppState(state)) return
   localStorage.setItem(STORAGE_KEY, JSON.stringify(state))
 }
 

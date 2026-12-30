@@ -4,6 +4,10 @@ Fair, explainable shift coverage and swap-chain planning for small clinics, rest
 
 **Live demo:** https://shiftbridge.apps.grok.bot
 
+[![CI](https://github.com/delicue/shiftbridge/actions/workflows/ci.yml/badge.svg)](https://github.com/delicue/shiftbridge/actions/workflows/ci.yml)
+[![CodeQL](https://github.com/delicue/shiftbridge/actions/workflows/codeql.yml/badge.svg)](https://github.com/delicue/shiftbridge/actions/workflows/codeql.yml)
+[![Semgrep](https://github.com/delicue/shiftbridge/actions/workflows/semgrep.yml/badge.svg)](https://github.com/delicue/shiftbridge/actions/workflows/semgrep.yml)
+
 ## Demo video
 
 Captioned walkthrough: [docs/demo/shiftbridge-demo.mp4](docs/demo/shiftbridge-demo.mp4)
@@ -93,6 +97,10 @@ Desktop and mobile captures of the key screens live in [`docs/screenshots`](docs
 - Swaps: `docs/screenshots/swaps-desktop.png`, `docs/screenshots/swaps-mobile.png`
 - Fairness: `docs/screenshots/fairness-desktop.png`, `docs/screenshots/fairness-mobile.png`
 - CSV import: `docs/screenshots/data-desktop.png`, `docs/screenshots/data-mobile.png`
+
+## Security
+
+ShiftBridge is a client-only app with `localStorage` state. The threat model, OWASP ASVS Level 1 checklist, and vulnerability reporting steps are in [SECURITY.md](SECURITY.md). CI runs lint, typecheck, tests, build, `npm audit`, CodeQL, and Semgrep.
 
 ## Future scope
 
