@@ -33,13 +33,15 @@ ShiftBridge is a mobile-friendly web app for a ~12-person team. It keeps the wee
 - Swap-chain search when no single replacement is eligible
 - Staff swap offers, manager approve/decline, schedule updates, and an audit log
 - Fairness dashboard with hours, overtime risk, and extra-shift bars
-- State persisted in `localStorage`
+- Shared organization state through the Laravel API
+- One-time import of an older `localStorage` snapshot
 
 ## Architecture
 
 ```mermaid
 flowchart LR
-  UI[Vue 3 views] --> Store[localStorage state]
+  UI[Vue 3 views] --> API[Laravel API]
+  API --> DB[(SQLite or Postgres/MySQL)]
   UI --> Engine[src/engine pure TypeScript]
   Engine --> Rank[Ranking and constraints]
   Engine --> Chains[Swap-chain search]
@@ -51,7 +53,7 @@ flowchart LR
   Fair --> UI
 ```
 
-The UI never encodes scheduling rules. Views call `src/engine`, which is covered by Vitest.
+The UI never encodes scheduling rules. Views call `src/engine`, which is covered by Vitest. The API stores the shared roster and enforces tenancy.
 
 ## How the swap-chain algorithm works
 
@@ -70,6 +72,7 @@ Hard rules are never relaxed: role, availability window, overlap, minimum rest, 
 - Vitest for engine tests
 - ESLint + vue-tsc
 - Playwright for screenshot capture
+- Laravel 13 API in `/server` with Sanctum SPA auth
 
 ## Run and test
 
@@ -81,6 +84,8 @@ npm run lint
 npm run typecheck
 npm run build
 ```
+
+The commands above still run the Vue app. Production mode also needs the API; see **Production** below.
 
 Sample CSV: start the app and use **Data → Download sample CSV**, or open `/sample-schedule.csv`.
 
@@ -94,11 +99,57 @@ Desktop and mobile captures of the key screens live in [`docs/screenshots`](docs
 - Fairness: `docs/screenshots/fairness-desktop.png`, `docs/screenshots/fairness-mobile.png`
 - CSV import: `docs/screenshots/data-desktop.png`, `docs/screenshots/data-mobile.png`
 
+## Production
+
+This branch turns the hackathon demo into a multi-user product. `main` remains the judged client-only entry.
+
+### Local production stack
+
+```bash
+# API
+cd server
+cp .env.example .env
+php artisan key:generate
+touch database/database.sqlite
+php artisan migrate --seed
+php artisan serve
+
+# SPA, in another terminal from the repo root
+npm install
+npm run dev
+```
+
+Vite proxies `/api` and `/sanctum` to `http://127.0.0.1:8000`.
+
+Seeded demo logins use `DEMO_SEED_PASSWORD`, or `ShiftBridge-Demo-2026!` when that variable is empty:
+
+- Harbor Street Clinic manager: `manager@harborstreet.example`
+- Harbor Street Clinic staff: `maria.santos@harborstreet.example`
+- Nightjar Kitchen manager: `manager@nightjar.example`
+
+### What production adds
+
+- Organizations, owner/manager/staff roles, and tenant isolation
+- Sanctum SPA login, registration, and password reset
+- Email notifications for call-outs, cover offers, and accepted swaps
+- SMS channel stubbed behind `SMS_DRIVER` / Twilio env vars
+- SQLite backups with retention, plus restore notes in [DEPLOY.md](DEPLOY.md)
+- Privacy, terms, and cookie pages marked as lawyer-review templates
+- Account export and deletion
+- Docker Compose for app, queue worker, and scheduler
+- Pest API tests and the existing Vitest engine tests
+
+### Tests
+
+```bash
+npm test
+cd server && php artisan test
+```
+
 ## Future scope
 
-- Laravel API for shared team state, auth, and multi-manager clinics
-- SMS integration so call-outs and swap offers leave the group chat
 - Multi-location float pools with travel-time rest rules
+- Live SMS after a Twilio account is configured
 
 ## AI assistance
 

@@ -1,4 +1,4 @@
-export type TeamId = 'clinic' | 'restaurant'
+export type TeamId = string
 
 export type ClinicRole = 'RN' | 'MA' | 'Front Desk'
 export type RestaurantRole = 'Cook' | 'Server' | 'Host'
@@ -34,7 +34,7 @@ export interface Shift {
   originalStaffId: string | null
 }
 
-export type SwapStatus = 'pending' | 'approved' | 'declined'
+export type SwapStatus = 'pending' | 'accepted' | 'approved' | 'declined'
 
 export interface SwapOffer {
   id: string

@@ -4,7 +4,7 @@ import pluginVue from 'eslint-plugin-vue'
 import tseslint from 'typescript-eslint'
 
 export default tseslint.config(
-  { ignores: ['dist', 'node_modules', 'docs/screenshots'] },
+  { ignores: ['dist', 'node_modules', 'docs/screenshots', 'server/**'] },
   {
     files: ['scripts/**/*.mjs'],
     languageOptions: { globals: globals.node },
