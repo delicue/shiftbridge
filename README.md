@@ -2,7 +2,7 @@
 
 Fair, explainable shift coverage and swap-chain planning for small clinics, restaurants, and shops.
 
-**Live demo:** LIVE_DEMO_URL
+**Live demo:** https://shiftbridge.apps.grok.bot
 
 ## Problem
 
