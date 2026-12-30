@@ -1,4 +1,5 @@
 export * from './types'
+export * from './grammar'
 export * from './time'
 export * from './constraints'
 export * from './ranking'

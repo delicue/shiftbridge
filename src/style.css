@@ -77,9 +77,11 @@ button { cursor: pointer; }
 
 .nav {
   display: flex;
+  flex-wrap: wrap;
   gap: 0.4rem;
-  overflow-x: auto;
+  width: 100%;
   max-width: 100%;
+  min-width: 0;
   padding: 0.75rem 1.25rem;
   background: #e7efe9;
   border-bottom: 1px solid var(--line);
@@ -92,6 +94,7 @@ button { cursor: pointer; }
   border-radius: 999px;
   font-weight: 700;
   white-space: nowrap;
+  flex: 0 0 auto;
 }
 .nav button[aria-current="page"] {
   background: var(--teal);
@@ -201,4 +204,15 @@ th, td { text-align: left; padding: 0.55rem; border-bottom: 1px solid var(--line
   .topbar-controls { width: 100%; }
   main { width: min(1180px, calc(100% - 1.25rem)); }
   .topbar, .nav { padding-left: 0.75rem; padding-right: 0.75rem; }
+}
+
+@media (max-width: 420px) {
+  .nav {
+    gap: 0.3rem;
+    padding: 0.5rem 0.55rem;
+  }
+  .nav button {
+    padding: 0.42rem 0.62rem;
+    font-size: 0.9rem;
+  }
 }

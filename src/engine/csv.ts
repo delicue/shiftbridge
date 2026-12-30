@@ -1,3 +1,4 @@
+import { withRoleArticle } from './grammar'
 import { ALL_ROLES, type CsvParseResult, type Role, type Shift, type StaffMember } from './types'
 import { isValidDate, parseTimeToMinutes } from './time'
 
@@ -73,7 +74,7 @@ export function parseScheduleCsv(text: string, staff: StaffMember[]): CsvParseRe
     if (!person) {
       errors.push(`Row ${rowNumber}: unknown staff name "${staffName}".`)
     } else if (person.role !== role) {
-      errors.push(`Row ${rowNumber}: ${person.name} is a ${person.role}, not ${role}.`)
+      errors.push(`Row ${rowNumber}: ${person.name} is ${withRoleArticle(person.role)}, not ${role}.`)
     }
 
     if (person && isValidDate(date) && parseTimeToMinutes(start) !== null && parseTimeToMinutes(end) !== null && ALL_ROLES.includes(role as Role) && person.role === role) {
