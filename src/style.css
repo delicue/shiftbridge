@@ -60,7 +60,7 @@ button { cursor: pointer; }
 .brand { font-size: 1.5rem; letter-spacing: 0.01em; }
 .brand span { color: #f3c77a; }
 .tagline { margin: 0; color: #d5ebe8; font-size: 0.95rem; }
-.topbar-controls { display: flex; flex-wrap: wrap; gap: 0.6rem; align-items: center; }
+.topbar-controls { display: flex; flex-wrap: wrap; gap: 0.6rem; align-items: flex-end; }
 .topbar label { display: grid; gap: 0.2rem; font-size: 0.8rem; }
 .topbar select, .topbar button, .btn {
   border: 0;
@@ -69,6 +69,13 @@ button { cursor: pointer; }
   background: #f7f3ea;
   color: var(--teal);
   font-weight: 700;
+}
+.topbar select,
+.topbar button {
+  box-sizing: border-box;
+  height: 2.4rem;
+  padding-top: 0;
+  padding-bottom: 0;
 }
 .btn-secondary { background: transparent; color: inherit; border: 1px solid currentColor; }
 .btn-gold { background: var(--gold); color: white; }
